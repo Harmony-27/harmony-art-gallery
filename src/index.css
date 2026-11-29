@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #0b0f19;
+  --app-surface: #141c2e;
+  --app-surface-muted: #1e293b;
+  --app-text: #f8fafc;
+  --app-muted: #94a3b8;
+  --app-border: #2a364f;
+  --app-accent: #ec4899;
+  --app-on-accent: #ffffff;
+}
+
+body {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-float-delayed {
+  animation: float 8s ease-in-out infinite 2s;
+}
+
+/* CodewithChat responsive base */
+@layer base {
+  :where(*, *::before, *::after) { box-sizing: border-box; }
+  :where(html) { -webkit-text-size-adjust: 100%; }
+  :where(body) { margin: 0; min-width: 0; }
+  :where(#root) { min-width: 0; min-height: 100vh; min-height: 100dvh; }
+  :where(img, video) { max-width: 100%; height: auto; }
+  :where(input, select, textarea) { max-width: 100%; }
+  :where(pre) { max-width: 100%; overflow-x: auto; }
+}
