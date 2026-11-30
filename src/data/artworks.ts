@@ -9,20 +9,14 @@ export interface Artwork {
 export const initialArtworks: Artwork[] = [
   {
     id: "",
-    title: "object sketch",
-    imageUrl: "https://i.ibb.co/XxmBgWLy/20261125-143728.jpg",
+    title: "colorful nature art",
+    imageUrl: "https://i.ibb.co/m5vx5Z0Z/20261125-143319.jpg",
     date: "",
   },
   {
     id: "",
     title: "rangoli",
     imageUrl: "https://i.ibb.co/gMsLqyth/20261125-143844.jpg",
-    date: "",
-  },
-  {
-    id: "",
-    title: "krishna",
-    imageUrl: "https://i.ibb.co/XkF4mNSY/20261125-143227.jpg",
     date: "",
   },
   {
@@ -39,14 +33,20 @@ export const initialArtworks: Artwork[] = [
   },
   {
     id: "",
-    title: "colorful nature art",
-    imageUrl: "https://i.ibb.co/m5vx5Z0Z/20261125-143319.jpg",
+    title: "krishna",
+    imageUrl: "https://i.ibb.co/XkF4mNSY/20261125-143227.jpg",
     date: "",
   },
   {
     id: "",
-    title: "line drawing",
-    imageUrl: "https://i.ibb.co/ZzyNkSZR/20261125-143642.jpg",
+    title: "object sketch",
+    imageUrl: "https://i.ibb.co/XxmBgWLy/20261125-143728.jpg",
+    date: "",
+  },
+  {
+    id: "",
+    title: "decorative sketch",
+    imageUrl: "https://i.ibb.co/Kjd1Xx8Z/20261125-143527.jpg",
     date: "",
   },
   {
@@ -57,8 +57,8 @@ export const initialArtworks: Artwork[] = [
   },
   {
     id: "",
-    title: "decorative sketch",
-    imageUrl: "https://i.ibb.co/Kjd1Xx8Z/20261125-143527.jpg",
+    title: "line drawing",
+    imageUrl: "https://i.ibb.co/ZzyNkSZR/20261125-143642.jpg",
     date: "",
   },
   {
@@ -71,6 +71,12 @@ export const initialArtworks: Artwork[] = [
     id: "",
     title: "barbie girl",
     imageUrl: "https://i.ibb.co/S76vbg5k/20261125-143406.jpg",
+    date: "",
+  },
+  {
+    id: "",
+    title: "little princess drawing",
+    imageUrl: "https://i.ibb.co/CKGJ6vcG/princess-drawing.png",
     date: "",
   },
 ];
