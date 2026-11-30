@@ -33,12 +33,6 @@ export const initialArtworks: Artwork[] = [
   },
   {
     id: "",
-    title: "decorative sketch",
-    imageUrl: "https://i.ibb.co/Kjd1Xx8Z/20261125-143527.jpg",
-    date: "",
-  },
-  {
-    id: "",
     title: "krishna",
     imageUrl: "https://i.ibb.co/XkF4mNSY/20261125-143227.jpg",
     date: "",
@@ -47,6 +41,12 @@ export const initialArtworks: Artwork[] = [
     id: "",
     title: "object sketch",
     imageUrl: "https://i.ibb.co/XxmBgWLy/20261125-143728.jpg",
+    date: "",
+  },
+  {
+    id: "",
+    title: "decorative sketch",
+    imageUrl: "https://i.ibb.co/Kjd1Xx8Z/20261125-143527.jpg",
     date: "",
   },
   {
