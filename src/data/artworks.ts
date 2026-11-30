@@ -9,18 +9,6 @@ export interface Artwork {
 export const initialArtworks: Artwork[] = [
   {
     id: "",
-    title: "barbie girl",
-    imageUrl: "https://i.ibb.co/S76vbg5k/20261125-143406.jpg",
-    date: "",
-  },
-  {
-    id: "",
-    title: "elsa",
-    imageUrl: "https://i.ibb.co/B2jjQvvG/20261125-143252.jpg",
-    date: "",
-  },
-  {
-    id: "",
     title: "object sketch",
     imageUrl: "https://i.ibb.co/XxmBgWLy/20261125-143728.jpg",
     date: "",
@@ -71,6 +59,18 @@ export const initialArtworks: Artwork[] = [
     id: "",
     title: "decorative sketch",
     imageUrl: "https://i.ibb.co/Kjd1Xx8Z/20261125-143527.jpg",
+    date: "",
+  },
+  {
+    id: "",
+    title: "elsa",
+    imageUrl: "https://i.ibb.co/B2jjQvvG/20261125-143252.jpg",
+    date: "",
+  },
+  {
+    id: "",
+    title: "barbie girl",
+    imageUrl: "https://i.ibb.co/S76vbg5k/20261125-143406.jpg",
     date: "",
   },
 ];
