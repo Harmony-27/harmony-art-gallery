@@ -14,7 +14,7 @@ export function Footer() {
 
         {/* Required Last Section */}
         <div className="text-slate-200 text-base sm:text-lg font-medium flex items-center gap-1.5 flex-wrap justify-center">
-          <span>Made by</span>
+          <span>Made by (click "Harmony Patel" to view portfolio ->)</span>
           <a
             href="https://harmony-27.github.io/Harmony-Patel-Portfolio/"
             target="_blank"
